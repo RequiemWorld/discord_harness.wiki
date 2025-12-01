@@ -1,0 +1,2 @@
+- All domain logic will run on a single thread and on in memory collections.
+  - The closest concept to a transaction in implementation will be executing multiple operations of domain logic before returning a result.
